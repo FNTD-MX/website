@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frente Nacional por un Transporte Digno - FNTD</title>
+    <meta name="description" content="Sitio oficial del Frente Nacional por un Transporte Digno. Conoce las ciudades en lucha, noticias y suma a tu colectiva.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Leaflet CSS for Map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo-container">
+                <div class="logo-wrapper">
+                    <img src="img/logo.png" alt="Logo FNTD" class="logo" onerror="this.src='https://via.placeholder.com/60?text=FNTD';">
+                </div>
+                <div class="logo-text">
+                    <h1>FNTD</h1>
+                    <span>Frente Nacional por un Transporte Digno</span>
+                </div>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#mapa">Mapa de Lucha</a></li>
+                    <li><a href="#noticias">Noticias</a></li>
+                    <li><a href="#archivo">Archivo Documental</a></li>
+                    <li><a href="#contacto" class="btn-primary">Súmate</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h2>Por un transporte público seguro, accesible y digno</h2>
+                <p>Coordinamos esfuerzos a nivel nacional para transformar la movilidad en México. Nuestra lucha es por el derecho a un transporte que priorice a las personas y no al capital.</p>
+                <a href="#contacto" class="btn-secondary">Únete al Frente</a>
+            </div>
+        </section>
+
+        <section id="mapa" class="section-mapa bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Ciudades en Lucha</h2>
+                    <p>Mapeo nacional de colectivas y movimientos sociales exigiendo un transporte digno.</p>
+                </div>
+                <div id="mexico-map" class="map-container"></div>
+            </div>
+        </section>
+
+        <section id="noticias" class="section-noticias">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Últimas Noticias</h2>
+                    <p>Actualizaciones sobre la movilidad y el transporte público en el país.</p>
+                </div>
+                <div class="news-grid">
+                    <article class="news-card">
+                        <div class="news-img bg-placeholder"></div>
+                        <div class="news-content">
+                            <span class="news-date">5 Mayo, 2026</span>
+                            <h3>Exigimos tarifas justas en el Área Metropolitana</h3>
+                            <p>Diversas colectivas se manifestaron para detener el aumento injustificado de la tarifa del transporte.</p>
+                            <a href="#" class="read-more">Leer más &rarr;</a>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-img bg-placeholder"></div>
+                        <div class="news-content">
+                            <span class="news-date">2 Mayo, 2026</span>
+                            <h3>Foro Nacional de Movilidad Sostenible</h3>
+                            <p>Organizaciones de más de 10 estados se reunieron para trazar la agenda del transporte digno.</p>
+                            <a href="#" class="read-more">Leer más &rarr;</a>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-img bg-placeholder"></div>
+                        <div class="news-content">
+                            <span class="news-date">28 Abril, 2026</span>
+                            <h3>Auditoría ciudadana a concesiones</h3>
+                            <p>Presentamos el primer informe sobre las condiciones reales del parque vehicular en el centro del país.</p>
+                            <a href="#" class="read-more">Leer más &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="archivo" class="section-archivo bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Archivo Institucional</h2>
+                    <p>Documentos, investigaciones y comunicados públicos.</p>
+                </div>
+                <div class="archive-container">
+                    <div class="archive-list">
+                        <div class="archive-item">
+                            <div class="file-icon">📄</div>
+                            <div class="file-info">
+                                <h4>Manifiesto FNTD 2026</h4>
+                                <span>PDF • 2.4 MB</span>
+                            </div>
+                            <button class="btn-download">Descargar</button>
+                        </div>
+                        <div class="archive-item">
+                            <div class="file-icon">📊</div>
+                            <div class="file-info">
+                                <h4>Reporte Nacional de Siniestralidad 2025</h4>
+                                <span>PDF • 5.1 MB</span>
+                            </div>
+                            <button class="btn-download">Descargar</button>
+                        </div>
+                    </div>
+                    
+                    <div class="archive-upload-box">
+                        <h3>Aportar Documento</h3>
+                        <p>¿Tienes una investigación o pliego petitorio? Súbelo a nuestro archivo público.</p>
+                        <form class="upload-form">
+                            <input type="file" id="file-upload" class="file-input" required>
+                            <label for="file-upload" class="file-label">Seleccionar Archivo</label>
+                            <button type="submit" class="btn-primary">Subir Documento</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section-contacto">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h2>Suma a tu Colectiva</h2>
+                        <p>El frente se construye con la unión de organizaciones locales. Si tu colectiva lucha por un transporte digno, envíanos tus datos para aparecer en el mapa y coordinar acciones.</p>
+                        <div class="contact-details">
+                            <p><strong>Email:</strong> contacto@fntd.mx</p>
+                            <p><strong>Redes:</strong> <a href="https://www.facebook.com/profile.php?id=61589421771932" target="_blank" style="color: white; text-decoration: underline;">Facebook FNTD</a></p>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="colectiva">Nombre de la Colectiva</label>
+                            <input type="text" id="colectiva" required placeholder="Ej. Movilidad Justa AC">
+                        </div>
+                        <div class="form-group">
+                            <label for="ciudad">Ciudad y Estado</label>
+                            <input type="text" id="ciudad" required placeholder="Ej. Guadalajara, Jalisco">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico</label>
+                            <input type="email" id="email" required placeholder="correo@ejemplo.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="logo-colectiva">Logo de la Colectiva</label>
+                            <input type="file" id="logo-colectiva" accept="image/*">
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Breve descripción de su lucha</label>
+                            <textarea id="mensaje" rows="4" required placeholder="Cuéntanos un poco sobre su trabajo..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-secondary btn-block">Enviar Solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>FNTD</h2>
+                <p>Frente Nacional por un Transporte Digno.</p>
+            </div>
+            <div class="footer-links">
+                <p>&copy; 2026 FNTD. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="script.js"></script>
+</body>
+</html>
